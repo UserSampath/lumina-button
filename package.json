@@ -1,0 +1,47 @@
+{
+  "name": "lumina-button",
+  "version": "1.1.3",
+  "description": "",
+  "main": "dist/index.js",
+  "types": "dist/types/lumina-button.d.ts",
+  "files": [
+    "dist"
+  ],
+  "keywords": [
+    "react",
+    "button",
+    "gradient",
+    "ui",
+    "lumina"
+  ],
+  "scripts": {
+    "start": "npx webpack serve",
+    
+     "build": "tsc && npx webpack --mode production ",
+    "prepublishOnly": "npm run build"
+  },
+  "author": "Nalaka Sampath",
+  "license": "ISC",
+  "peerDependencies": {
+    "react": ">=18.0.0",
+    "react-dom": ">=18.0.0"
+  },
+  "dependencies": {
+    "lumina-button": "^1.0.0",
+    "react": ">=18.0.0",
+    "react-dom": ">=18.0.0"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.24.7",
+    "@babel/preset-react": "^7.24.7",
+    "babel-loader": "^9.1.3",
+    "copy-webpack-plugin": "^13.0.1",
+    "css-loader": "^7.1.2",
+    "html-webpack-plugin": "^5.6.0",
+    "style-loader": "^4.0.0",
+    "typescript": "^5.9.2",
+    "webpack": "^5.101.3",
+    "webpack-cli": "^5.1.4",
+    "webpack-dev-server": "^5.2.2"
+  }
+}

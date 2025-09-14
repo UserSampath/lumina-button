@@ -1,0 +1,742 @@
+/* 🌟 Base Styles */
+.lumina-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: inherit;
+  font-weight: 500;
+  cursor: pointer;
+  border: none;
+  outline: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 6px;
+  transition: all 0.25s ease-in-out;
+  position: relative;
+  overflow: hidden;
+  user-select: none;
+}
+
+.lumina-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* 🌈 Variants */
+.lumina-btn.primary {
+  background: #4f46e5; /* indigo */
+  color: #fff;
+}
+.lumina-btn.primary:hover:not(:disabled) {
+  background: #4338ca;
+}
+
+
+
+.lumina-btn.secondary {
+  background: #e5e7eb; /* gray */
+  color: #111827;
+}
+.lumina-btn.secondary:hover:not(:disabled) {
+  background: #d1d5db;
+}
+
+.lumina-btn.outline {
+  background: transparent;
+  border: 2px solid #4f46e5;
+  color: #4f46e5;
+}
+.lumina-btn.outline:hover:not(:disabled) {
+  background: #eef2ff;
+}
+
+.lumina-btn.ghost {
+  background: transparent;
+  color: #4f46e5;
+}
+.lumina-btn.ghost:hover:not(:disabled) {
+  background: rgba(79, 70, 229, 0.1);
+}
+
+/* ✅ Success */
+.lumina-btn.success {
+  background: #22c55e; /* green */
+  color: #fff;
+}
+.lumina-btn.success:hover:not(:disabled) {
+  background: #16a34a;
+}
+
+/* ⚠️ Warning */
+.lumina-btn.warning {
+  background: #facc15; /* yellow */
+  color: #111;
+}
+.lumina-btn.warning:hover:not(:disabled) {
+  background: #eab308;
+}
+
+/* ❌ Danger */
+.lumina-btn.danger {
+  background: #ef4444; /* red */
+  color: #fff;
+}
+.lumina-btn.danger:hover:not(:disabled) {
+  background: #dc2626;
+}
+
+/* 🌊 Info */
+.lumina-btn.info {
+  background: #3b82f6; /* blue */
+  color: #fff;
+}
+.lumina-btn.info:hover:not(:disabled) {
+  background: #2563eb;
+}
+
+/* ⚪ Light */
+.lumina-btn.light {
+  background: #f9fafb; /* very light gray */
+  color: #111827;
+  border: 1px solid #e5e7eb;
+}
+
+.lumina-btn.light:hover:not(:disabled) {
+  background: #f3f4f6;
+}
+
+/* ⚫ Dark */
+.lumina-btn.dark {
+  background: #111827; /* almost black */
+  color: #fff;
+}
+.lumina-btn.dark:hover:not(:disabled) {
+  background: #000000;
+}
+
+/* 🟢 Link (styled as text) */
+.lumina-btn.link {
+  background: transparent;
+  color: #4f46e5;
+  padding: 0; 
+  font-weight: 500;
+  text-decoration: underline;
+}
+.lumina-btn.link:hover:not(:disabled) {
+  color: #4338ca;
+  text-decoration: none;
+}
+
+/* 🌈 Outline Variants */
+.lumina-btn.outline-primary {
+  background: transparent;
+  border: 2px solid #4f46e5;
+  color: #4f46e5;
+}
+.lumina-btn.outline-primary:hover:not(:disabled) {
+  background: #eef2ff;
+}
+
+.lumina-btn.outline-secondary {
+  background: transparent;
+  border: 2px solid #6b7280; /* gray */
+  color: #374151;
+}
+.lumina-btn.outline-secondary:hover:not(:disabled) {
+  background: #f3f4f6;
+}
+
+.lumina-btn.outline-success {
+  background: transparent;
+  border: 2px solid #22c55e;
+  color: #22c55e;
+}
+.lumina-btn.outline-success:hover:not(:disabled) {
+  background: #dcfce7;
+}
+
+.lumina-btn.outline-warning {
+  background: transparent;
+  border: 2px solid #facc15;
+  color: #facc15;
+}
+.lumina-btn.outline-warning:hover:not(:disabled) {
+  background: #fef9c3;
+}
+
+.lumina-btn.outline-danger {
+  background: transparent;
+  border: 2px solid #ef4444;
+  color: #ef4444;
+}
+.lumina-btn.outline-danger:hover:not(:disabled) {
+  background: #fee2e2;
+}
+
+.lumina-btn.outline-info {
+  background: transparent;
+  border: 2px solid #3b82f6;
+  color: #3b82f6;
+}
+.lumina-btn.outline-info:hover:not(:disabled) {
+  background: #dbeafe;
+}
+
+.lumina-btn.outline-light {
+  background: transparent;
+  border: 2px solid #d1d5db;
+  color: #374151;
+}
+.lumina-btn.outline-light:hover:not(:disabled) {
+  background: #f9fafb;
+}
+
+.lumina-btn.outline-dark {
+  background: transparent;
+  border: 2px solid #111827;
+  color: #111827;
+}
+.lumina-btn.outline-dark:hover:not(:disabled) {
+  background: #e5e7eb;
+}
+
+
+
+
+/* Link doesn’t really need outline */
+
+
+/* 📏 Sizes */
+.lumina-btn.small {
+  padding: 0.4rem 0.8rem;
+  font-size: 0.85rem;
+}
+.lumina-btn.medium {
+  padding: 0.6rem 1.2rem;
+  font-size: 1rem;
+}
+.lumina-btn.large {
+  padding: 0.8rem 1.6rem;
+  font-size: 1.1rem;
+}
+
+
+/* 🔥 Glow Effect */
+.lumina-btn.glow {
+  box-shadow: 0 0 12px rgba(99, 102, 241, 0.8);
+}
+.lumina-btn.glow:hover:not(:disabled) {
+  box-shadow: 0 0 18px rgba(99, 102, 241, 1);
+}
+
+/* 🌈 Gradient Variants */
+
+/* Indigo → Purple → Pink */
+.lumina-btn.gradient-indigo {
+  background: linear-gradient(45deg, #6366f1, #8b5cf6, #ec4899);
+  color: #fff;
+}
+.lumina-btn.gradient-indigo:hover:not(:disabled) {
+  background: linear-gradient(45deg, #4f46e5, #7c3aed, #db2777);
+}
+
+/* Blue → Cyan */
+.lumina-btn.gradient-blue {
+  background: linear-gradient(45deg, #3b82f6, #06b6d4);
+  color: #fff;
+}
+.lumina-btn.gradient-blue:hover:not(:disabled) {
+  background: linear-gradient(45deg, #2563eb, #0891b2);
+}
+
+/* Green → Lime */
+.lumina-btn.gradient-green {
+  background: linear-gradient(45deg, #22c55e, #84cc16);
+  color: #fff;
+}
+.lumina-btn.gradient-green:hover:not(:disabled) {
+  background: linear-gradient(45deg, #16a34a, #65a30d);
+}
+
+/* Orange → Red */
+.lumina-btn.gradient-orange {
+  background: linear-gradient(45deg, #f97316, #dc2626);
+  color: #fff;
+}
+.lumina-btn.gradient-orange:hover:not(:disabled) {
+  background: linear-gradient(45deg, #ea580c, #b91c1c);
+}
+
+/* Pink → Rose */
+.lumina-btn.gradient-pink {
+  background: linear-gradient(45deg, #ec4899, #db2777);
+  color: #fff;
+}
+.lumina-btn.gradient-pink:hover:not(:disabled) {
+  background: linear-gradient(45deg, #be185d, #be123c);
+}
+
+/* Dark → Purple */
+.lumina-btn.gradient-dark {
+  background: linear-gradient(45deg, #1f2937, #4b5563, #6d28d9);
+  color: #fff;
+}
+.lumina-btn.gradient-dark:hover:not(:disabled) {
+  background: linear-gradient(45deg, #111827, #374151, #5b21b6);
+}
+
+/* 🌊 Aqua → Teal → Emerald */
+.lumina-btn.gradient-aqua {
+  background: linear-gradient(45deg, #06b6d4, #10b981, #059669);
+  color: #fff;
+}
+.lumina-btn.gradient-aqua:hover:not(:disabled) {
+  background: linear-gradient(45deg, #0891b2, #059669, #047857);
+}
+
+/* ☀️ Yellow → Amber → Orange */
+.lumina-btn.gradient-sunset {
+  background: linear-gradient(45deg, #facc15, #f59e0b, #ea580c);
+  color: #111;
+}
+.lumina-btn.gradient-sunset:hover:not(:disabled) {
+  background: linear-gradient(45deg, #eab308, #d97706, #c2410c);
+}
+
+/* 🍇 Purple → Violet → Indigo */
+.lumina-btn.gradient-violet {
+  background: linear-gradient(45deg, #a855f7, #7c3aed, #4f46e5);
+  color: #fff;
+}
+.lumina-btn.gradient-violet:hover:not(:disabled) {
+  background: linear-gradient(45deg, #9333ea, #6d28d9, #3730a3);
+}
+
+/* 🌹 Red → Pink → Purple */
+.lumina-btn.gradient-rose {
+  background: linear-gradient(45deg, #f43f5e, #ec4899, #8b5cf6);
+  color: #fff;
+}
+.lumina-btn.gradient-rose:hover:not(:disabled) {
+  background: linear-gradient(45deg, #e11d48, #db2777, #7c3aed);
+}
+
+/* ⚡ Neon Cyan → Purple → Pink */
+.lumina-btn.gradient-neon {
+  background: linear-gradient(45deg, #06b6d4, #6366f1, #ec4899);
+  color: #fff;
+}
+.lumina-btn.gradient-neon:hover:not(:disabled) {
+  background: linear-gradient(45deg, #0891b2, #4f46e5, #db2777);
+}
+
+/* 🖤 Black → Gray → Silver */
+.lumina-btn.gradient-silver {
+  background: linear-gradient(45deg, #000000, #374151, #9ca3af);
+  color: #fff;
+}
+.lumina-btn.gradient-silver:hover:not(:disabled) {
+  background: linear-gradient(45deg, #111827, #4b5563, #d1d5db);
+}
+
+/* 🍂 Brown → Amber → Yellow */
+.lumina-btn.gradient-earth {
+  background: linear-gradient(45deg, #92400e, #d97706, #facc15);
+  color: #fff;
+}
+.lumina-btn.gradient-earth:hover:not(:disabled) {
+  background: linear-gradient(45deg, #78350f, #b45309, #eab308);
+}
+
+/* 🎆 Rainbow */
+.lumina-btn.gradient-rainbow {
+  background: linear-gradient(90deg, red, orange, yellow, green, blue, indigo, violet);
+  color: #fff;
+}
+.lumina-btn.gradient-rainbow:hover:not(:disabled) {
+  filter: brightness(1.15);
+}
+
+
+
+
+/* ⬛ Full Width */
+.lumina-btn.full {
+  width: 100%;
+  display: flex;
+}
+
+/* ⏳ Loader */
+.loader {
+  border: 3px solid #f3f3f3;
+  border-top: 3px solid #6366f1;
+  border-radius: 50%;
+  width: 18px;
+  height: 18px;
+  animation: spin 0.8s linear infinite;
+}
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* 🎭 Animations */
+.lumina-btn.anim-pulse {
+  animation: pulse 1.5s infinite;
+}
+@keyframes pulse {
+  0% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.05); opacity: 0.9; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+.lumina-btn.anim-wave {
+  position: relative;
+  overflow: hidden;
+}
+.lumina-btn.anim-wave::after {
+  content: "";
+  position: absolute;
+  left: -100%;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(255,255,255,0.3);
+  transform: skewX(-20deg);
+}
+.lumina-btn.anim-wave:hover::after {
+  animation: wave 0.7s ease forwards;
+}
+@keyframes wave {
+  to { left: 200%; }
+}
+
+.lumina-btn.anim-bounce {
+  animation: bounce 1s infinite;
+}
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-4px); }
+}
+
+/* 🔗 Icons */
+.icon-left, .icon-right {
+  display: inline-flex;
+  align-items: center;
+}
+.icon-left {
+  margin-right: 0.5rem;
+}
+.icon-right {
+  margin-left: 0.5rem;
+}
+
+
+/* 🎨 Rounded Variants */
+.lumina-btn.rounded-none {
+  border-radius: 0;
+}
+
+.lumina-btn.rounded-sm {
+  border-radius: 4px;
+}
+
+.lumina-btn.rounded-md {
+  border-radius: 8px;
+}
+
+.lumina-btn.rounded-lg {
+  border-radius: 12px;
+}
+
+.lumina-btn.rounded-xl {
+  border-radius: 20px;
+}
+
+.lumina-btn.rounded-full {
+  border-radius: 9999px;
+}
+
+
+/* Outline Mode (applies to any variant/gradient) */
+.lumina-btn.outline {
+  background: transparent !important;
+  border: 2px solid currentColor;  /* inherit color */
+  color: inherit;
+}
+
+.lumina-btn.outline:hover:not(:disabled) {
+  background: rgba(0,0,0,0.05); /* subtle hover effect */
+}
+
+/* 🌟 Universal Outline */
+.lumina-btn.outline {
+  background: transparent !important;
+  border: 2px solid currentColor;
+  color: inherit;
+}
+
+/* 🌈 Gradient Outline Variants */
+
+/* Indigo → Purple → Pink */
+.lumina-btn.gradient-indigo.outline {
+  border-color: #6366f1;
+  color: #6366f1;
+}
+.lumina-btn.gradient-indigo.outline:hover:not(:disabled) {
+  background: rgba(99, 102, 241, 0.1);
+}
+
+/* Blue → Cyan */
+.lumina-btn.gradient-blue.outline {
+  border-color: #3b82f6;
+  color: #3b82f6;
+}
+.lumina-btn.gradient-blue.outline:hover:not(:disabled) {
+  background: rgba(59, 130, 246, 0.1);
+}
+
+/* Green → Lime */
+.lumina-btn.gradient-green.outline {
+  border-color: #22c55e;
+  color: #22c55e;
+}
+.lumina-btn.gradient-green.outline:hover:not(:disabled) {
+  background: rgba(34, 197, 94, 0.1);
+}
+
+/* Orange → Red */
+.lumina-btn.gradient-orange.outline {
+  border-color: #f97316;
+  color: #f97316;
+}
+.lumina-btn.gradient-orange.outline:hover:not(:disabled) {
+  background: rgba(249, 115, 22, 0.1);
+}
+
+/* Pink → Rose */
+.lumina-btn.gradient-pink.outline {
+  border-color: #ec4899;
+  color: #ec4899;
+}
+.lumina-btn.gradient-pink.outline:hover:not(:disabled) {
+  background: rgba(236, 72, 153, 0.1);
+}
+
+/* Dark → Purple */
+.lumina-btn.gradient-dark.outline {
+  border-color: #6d28d9;
+  color: #6d28d9;
+}
+.lumina-btn.gradient-dark.outline:hover:not(:disabled) {
+  background: rgba(109, 40, 217, 0.1);
+}
+
+/* Aqua → Teal → Emerald */
+.lumina-btn.gradient-aqua.outline {
+  border-color: #06b6d4;
+  color: #06b6d4;
+}
+.lumina-btn.gradient-aqua.outline:hover:not(:disabled) {
+  background: rgba(6, 182, 212, 0.1);
+}
+
+/* Sunset (Yellow → Amber → Orange) */
+.lumina-btn.gradient-sunset.outline {
+  border-color: #f59e0b;
+  color: #f59e0b;
+}
+.lumina-btn.gradient-sunset.outline:hover:not(:disabled) {
+  background: rgba(245, 158, 11, 0.1);
+}
+
+/* Violet */
+.lumina-btn.gradient-violet.outline {
+  border-color: #7c3aed;
+  color: #7c3aed;
+}
+.lumina-btn.gradient-violet.outline:hover:not(:disabled) {
+  background: rgba(124, 58, 237, 0.1);
+}
+
+/* Rose */
+.lumina-btn.gradient-rose.outline {
+  border-color: #f43f5e;
+  color: #f43f5e;
+}
+.lumina-btn.gradient-rose.outline:hover:not(:disabled) {
+  background: rgba(244, 63, 94, 0.1);
+}
+
+/* Neon */
+.lumina-btn.gradient-neon.outline {
+  border-color: #06b6d4;
+  color: #06b6d4;
+}
+.lumina-btn.gradient-neon.outline:hover:not(:disabled) {
+  background: rgba(6, 182, 212, 0.1);
+}
+
+/* Silver */
+.lumina-btn.gradient-silver.outline {
+  border-color: #9ca3af;
+  color: #9ca3af;
+}
+.lumina-btn.gradient-silver.outline:hover:not(:disabled) {
+  background: rgba(156, 163, 175, 0.1);
+}
+
+/* Earth */
+.lumina-btn.gradient-earth.outline {
+  border-color: #d97706;
+  color: #d97706;
+}
+.lumina-btn.gradient-earth.outline:hover:not(:disabled) {
+  background: rgba(217, 119, 6, 0.1);
+}
+
+/* Rainbow */
+.lumina-btn.gradient-rainbow.outline {
+  border-image: linear-gradient(90deg, red, orange, yellow, green, blue, indigo, violet) 1;
+  border-style: solid;
+  border-width: 2px;
+  color: #ec4899; /* pick one accent, or use text gradient if you prefer */
+}
+.lumina-btn.gradient-rainbow.outline:hover:not(:disabled) {
+  background: rgba(236, 72, 153, 0.1);
+}
+
+/* Base hover-fill */
+.lumina-btn.hover-fill {
+  position: relative;
+  overflow: hidden;
+  z-index: 0;
+  transition: color 0.4s ease-in-out; /* smooth text color change */
+}
+
+/* The fill layer */
+.lumina-btn.hover-fill::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 0%;
+  height: 100%;
+  z-index: -1; /* behind text */
+  transition: width 0.4s ease-in-out;
+  border-radius: inherit; /* match button rounding */
+}
+
+/* Hover expands fill */
+.lumina-btn.hover-fill:hover::before {
+  width: 100%;
+}
+
+/* 🌈 Hover Fill Backgrounds */
+.lumina-btn.primary.hover-fill::before {
+  background: #4f46e5;
+}
+
+.lumina-btn.secondary.hover-fill::before {
+  background: #e5e7eb;
+}
+
+.lumina-btn.outline.hover-fill::before {
+  background: #4f46e5;
+}
+
+.lumina-btn.ghost.hover-fill::before {
+  background: rgba(79, 70, 229, 0.2);
+}
+
+.lumina-btn.success.hover-fill::before {
+  background: #22c55e;
+}
+
+.lumina-btn.warning.hover-fill::before {
+  background: #facc15;
+}
+
+.lumina-btn.danger.hover-fill::before {
+  background: #ef4444;
+}
+
+.lumina-btn.info.hover-fill::before {
+  background: #3b82f6;
+}
+
+.lumina-btn.light.hover-fill::before {
+  background: #f3f4f6;
+}
+
+.lumina-btn.dark.hover-fill::before {
+  background: #111827;
+}
+
+.lumina-btn.link.hover-fill::before {
+  background: rgba(79, 70, 229, 0.1);
+}
+
+/* Make text white when hover-fill is active */
+.lumina-btn.hover-fill:hover {
+  color: #fff;
+}
+
+
+/* Change text color to white on hover */
+.lumina-btn.hover-fill:hover {
+  color: #fff;
+}
+
+
+.lumina-btn.hover-scale:hover {
+  transform: scale(1.05);
+  transition: transform 0.2s ease-in-out;
+}
+
+.lumina-btn.hover-shadow:hover {
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+.lumina-btn.hover-glow:hover {
+  box-shadow: 0 0 12px rgba(99,102,241,0.8);
+}
+
+.lumina-btn.hover-wave {
+  position: relative;
+  overflow: hidden;
+}
+
+.lumina-btn.hover-wave::after {
+  content: '';
+  position: absolute;
+  width: 100%; height: 100%;
+  top: 0; left: -100%;
+  background: rgba(255, 255, 255, 0.278);
+  transform: skewX(-20deg);
+  transition: all 0.5s ease;
+}
+
+.lumina-btn.hover-wave:hover::after {
+  left: 200%;
+}
+
+.lumina-btn.hover-fade:hover {
+  opacity: 0.8;
+  transition: opacity 0.3s;
+}
+
+/* Shadow variants */
+.lumina-btn.shadow-sm {
+  box-shadow: 0 1px 2px rgba(103, 103, 103, 0.425);
+}
+.lumina-btn.shadow-md {
+  box-shadow: 0 4px 6px rgba(103, 103, 103, 0.425);
+}
+.lumina-btn.shadow-lg {
+  box-shadow: 0 10px 15px rgba(103, 103, 103, 0.425);
+}
+.lumina-btn.shadow-xl {
+  box-shadow: 0 20px 25px rgba(103, 103, 103, 0.425);
+}
+
